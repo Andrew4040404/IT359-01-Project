@@ -8,10 +8,10 @@
 
 ## Success Criteria
 
-1. MAC packet decodes.
-2. RSSI data is calculated.
-3. The program can analyze and compare packets.
-4. Location is accurate.
+1. MAC packet decodes. Complete
+2. RSSI data is calculated. Complete
+3. The program can analyze and compare packets. Complete
+4. Location is accurate. Incomplete
 
 ## Stakeholders
 
