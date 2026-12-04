@@ -79,10 +79,10 @@ Radioconda and all subsequent dependencies, including the 802.11 module, which i
 
 ## Action Items
 
-1. Order parts and confirm electronics. *(In progress)*
-2. Diagram physical hardware.
+1. Order parts and confirm electronics. Complete
+2. Diagram physical hardware. Complete
 3. Write the DSP program in Python/GNU Radio. *(In progress)*
 4. Diagram the DSP in GNU Radio. *(Occurs as the program is written)*
-5. Write a program to compare beacon packet information.
-6. Write a simple program to display location, most likely using Visual Basic because it works well with Python.
-7. Write up.
+5. Write a program to compare beacon packet information. Complete
+6. Write a simple program to display location, most likely using Visual Basic because it works well with Python. Incomplete
+7. Write up. Complete
